@@ -16,6 +16,8 @@ const skills = [
   "OOP",
   "DSA",
   "APIs",
+  "Backend Development",
+  "Database Basics",
 ];
 
 const projects = [
@@ -30,14 +32,14 @@ const projects = [
     title: "Lachit Connect",
     category: "Hostel Community App",
     description:
-      "A hostel-focused mobile app concept for notices, login, OTP verification, memories, and communication inside Lachit Borphukan Boys’ Hostel.",
-    tech: ["React Native", "Firebase", "OTP"],
+      "A hostel-focused mobile app concept for notices, login, OTP verification, memories, user access, and communication inside Lachit Borphukan Boys’ Hostel.",
+    tech: ["React Native", "Firebase", "OTP", "Backend Logic"],
   },
   {
-    title: "AP Assignments",
-    category: "Academic Repository",
+    title: "Academic Project Experience",
+    category: "Programming & Development Work",
     description:
-      "A structured GitHub repository containing assignments in C, Java, Python, and React covering OOP, complexity, collections, dashboards, and file handling.",
+      "A collection of academic programming work in C, Java, Python, and React, covering OOP, complexity analysis, collections, dashboards, file handling, and real problem-solving practice.",
     tech: ["C", "Java", "Python", "React"],
   },
 ];
@@ -114,7 +116,7 @@ function App() {
         <div className="panel-content intro-grid">
           <div className="intro-copy">
             <p className="eyebrow" data-reveal>
-              B.Tech CSE Student · Developer · Community Leader
+              B.Tech CSE Student · Frontend · Backend · App Development
             </p>
 
             <h1 data-reveal>
@@ -123,8 +125,9 @@ function App() {
 
             <p className="hero-text" data-reveal>
               I’m <strong>Prachujya Gogoi</strong>, a Computer Science student
-              at Tezpur University. I build mobile and web projects, work with
-              modern frontend tools, and solve real student-community problems.
+              at Tezpur University. I build mobile and web projects, explore
+              backend development, work with modern frontend tools, and solve
+              real student-community problems through technology.
             </p>
 
             <div className="hero-actions" data-reveal>
@@ -141,7 +144,7 @@ function App() {
             <div className="signature-top">
               <div>
                 <p className="muted">Currently focused on</p>
-                <h2>React Native · Firebase · Product Thinking</h2>
+                <h2>React Native · Backend Development · Product Thinking</h2>
               </div>
               <span className="status-dot"></span>
             </div>
@@ -157,7 +160,7 @@ function App() {
                 <code>{`const profile = {
   name: "Prachujya Gogoi",
   role: "CSE Student",
-  builds: ["Apps", "Web UI", "Dashboards"],
+  builds: ["Apps", "Web UI", "Backend Logic"],
   mindset: "Learn. Build. Improve."
 };`}</code>
               </pre>
@@ -169,12 +172,8 @@ function App() {
                 <p>Projects</p>
               </div>
               <div>
-                <h3>4+</h3>
+                <h3>5+</h3>
                 <p>Stacks</p>
-              </div>
-              <div>
-                <h3>LBBH</h3>
-                <p>Leadership</p>
               </div>
             </div>
           </aside>
@@ -197,8 +196,16 @@ function App() {
             <p>
               I am currently pursuing B.Tech in Computer Science and Engineering
               at Tezpur University. My interests include mobile app development,
-              frontend engineering, product design, full-stack systems, and
-              management.
+              frontend engineering, backend development, database-driven
+              systems, APIs, product design, full-stack systems, and management.
+            </p>
+
+            <p>
+              I enjoy building practical projects that connect design,
+              functionality, and real-world use. I am especially interested in
+              learning how frontend interfaces, backend logic, authentication,
+              databases, and APIs work together to create complete digital
+              products.
             </p>
 
             <p>
@@ -290,21 +297,38 @@ function App() {
           <h2 data-reveal>Let’s build something meaningful.</h2>
 
           <p data-reveal>
-            Open to internships, collaborations, learning opportunities, and
-            project discussions.
+            Open to internships, collaborations, learning opportunities, backend
+            learning opportunities, frontend projects, and full-stack project
+            discussions.
           </p>
 
           <div className="contact-links" data-reveal>
-            <a href="mailto:your-email@example.com">your-email@example.com</a>
+            <a href="mailto:prachujyagogoi2006@gmail.com">
+              <span>Email</span>
+              <strong>prachujyagogoi2006@gmail.com</strong>
+            </a>
+
+            <a href="tel:+918638436896">
+              <span>Mobile</span>
+              <strong>8638436896</strong>
+            </a>
+
             <a
               href="https://github.com/prachujyagogoi"
               target="_blank"
               rel="noreferrer"
             >
-              GitHub
+              <span>GitHub</span>
+              <strong>prachujyagogoi</strong>
             </a>
-            <a href="#" target="_blank" rel="noreferrer">
-              LinkedIn
+
+            <a
+              href="https://www.linkedin.com/in/prachujya-gogoi-84486b326"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>LinkedIn</span>
+              <strong>Prachujya Gogoi</strong>
             </a>
           </div>
         </div>
